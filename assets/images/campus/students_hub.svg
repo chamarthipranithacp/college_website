@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hubBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="500" fill="url(#hubBg)" />
+  
+  <!-- Glowing circular mesh background -->
+  <circle cx="200" cy="250" r="180" fill="#3b82f6" opacity="0.08" filter="blur(50px)" />
+  <circle cx="600" cy="250" r="180" fill="#ec4899" opacity="0.08" filter="blur(50px)" />
+  
+  <!-- Interactive Boards / Presentation screens -->
+  <rect x="80" y="80" width="200" height="150" rx="8" fill="url(#cardGrad)" stroke="#312e81" stroke-width="1.5" />
+  <text x="180" y="120" font-family="'Outfit', sans-serif" font-size="14" font-weight="700" fill="#60a5fa" text-anchor="middle">Incubation Center</text>
+  <path d="M120,150 Q180,180 240,150" fill="none" stroke="#60a5fa" stroke-width="2" />
+  <circle cx="180" cy="165" r="4" fill="#ffd700" />
+  
+  <rect x="520" y="80" width="200" height="150" rx="8" fill="url(#cardGrad)" stroke="#312e81" stroke-width="1.5" />
+  <text x="620" y="120" font-family="'Outfit', sans-serif" font-size="14" font-weight="700" fill="#f472b6" text-anchor="middle">AIML Innovation Cell</text>
+  <circle cx="620" cy="170" r="25" fill="none" stroke="#f472b6" stroke-width="2" stroke-dasharray="5 3" />
+  <path d="M605,170 L635,170 M620,155 L620,185" stroke="#f472b6" stroke-width="2" />
+
+  <!-- Center Piece: Hologram table -->
+  <ellipse cx="400" cy="380" rx="180" ry="40" fill="#1e293b" stroke="#475569" stroke-width="2" />
+  <ellipse cx="400" cy="380" rx="160" ry="30" fill="none" stroke="url(#accentGrad)" stroke-width="1.5" />
+  
+  <!-- Hologram light beam -->
+  <polygon points="340,380 460,380 430,220 370,220" fill="url(#accentGrad)" opacity="0.15" />
+  
+  <!-- Holographic Floating Globe/Sphere -->
+  <circle cx="400" cy="200" r="30" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="6,4" />
+  <circle cx="400" cy="200" r="15" fill="none" stroke="#f472b6" stroke-width="1" />
+  <ellipse cx="400" cy="200" rx="40" ry="10" fill="none" stroke="#06b6d4" stroke-width="1.5" />
+  
+
+  <!-- Modern Desk chairs simplified -->
+  <rect x="250" y="380" width="30" height="40" rx="5" fill="#334155" />
+  <rect x="520" y="380" width="30" height="40" rx="5" fill="#334155" />
+</svg>

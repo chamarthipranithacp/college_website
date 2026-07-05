@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events &amp; Achievements | AIML Deemed to be University</title>
+  <meta name="description" content="Check upcoming workshops, fests, hackathons, and latest announcements at AIML Deemed to be University.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation Bar -->
+  <header>
+    <div class="navbar-container">
+      <a href="../index.html" class="logo-wrapper">
+        <img src="../assets/icons/aiml_logo.svg" alt="AIML Logo" class="logo-icon">
+        <div class="logo-text">
+          <h1>AIML</h1>
+          <p>Deemed to be University</p>
+        </div>
+      </a>
+
+      <button class="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item-dropdown">
+            <a href="departments.html" class="nav-link">Departments</a>
+            <ul class="dropdown-menu">
+              <li class="dropdown-item"><a href="departments.html#aiml">AI &amp; ML</a></li>
+              <li class="dropdown-item"><a href="departments.html#cse">Computer Science</a></li>
+              <li class="dropdown-item"><a href="departments.html#ece">Electronics &amp; Comm</a></li>
+              <li class="dropdown-item"><a href="departments.html#mech">Mechanical Eng</a></li>
+            </ul>
+          </li>
+          <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+          <li><a href="placements.html" class="nav-link">Placements</a></li>
+          <li><a href="faculty.html" class="nav-link">Faculty</a></li>
+          <li><a href="events.html" class="nav-link active">Events</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+              <svg class="moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+              </svg>
+              <svg class="sun-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="section" style="padding-top:140px; padding-bottom:50px; background: linear-gradient(135deg, var(--bg-secondary), var(--bg-primary)); text-align:center;">
+    <div class="container animate-fade-in">
+      <h1 style="font-size:3rem; margin-bottom:10px;">Events &amp; Achievements</h1>
+      <p style="color:var(--text-secondary); max-width:600px; margin:0 auto;">Stay updated with campus technical symposiums, research news, fests, and student milestones.</p>
+    </div>
+  </section>
+
+  <!-- Spotlight Event Countdown -->
+  <section class="section">
+    <div class="container">
+      <div class="glass-card about-grid" style="grid-template-columns:1fr 1.2fr; border-left: 5px solid var(--accent-primary)">
+        <div class="animate-slide-up">
+          <span style="background-color: var(--accent-primary); color:#ffffff; padding:4px 12px; border-radius:12px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em;">Featured Event</span>
+          <h2 style="font-size:2rem; margin-top:12px; margin-bottom:10px;">National AIML Hackathon 2026</h2>
+          <p style="color:var(--text-secondary); font-size:0.95rem; margin-bottom:15px">A 36-hour coding challenge focusing on generative models, automated bots, and AI optimization schemes. Register to win cash awards and networking opportunities.</p>
+          
+          <!-- Event Date & Venue -->
+          <div style="font-size:0.9rem; color:var(--text-muted); margin-bottom:20px;">
+            📍 <strong>Venue:</strong> AIML Central Seminar Hall<br>
+            📅 <strong>Date:</strong> August 5, 2026 (Live registration open)
+          </div>
+
+          <!-- Countdown Timer -->
+          <h4 style="font-size:0.9rem; margin-bottom:8px; color:var(--text-primary);">Registration Closes In:</h4>
+          <div class="countdown-container">
+            <div class="countdown-box"><span class="countdown-time days-val">00</span><span class="countdown-label">Days</span></div>
+            <div class="countdown-box"><span class="countdown-time hours-val">00</span><span class="countdown-label">Hours</span></div>
+            <div class="countdown-box"><span class="countdown-time minutes-val">00</span><span class="countdown-label">Mins</span></div>
+            <div class="countdown-box"><span class="countdown-time seconds-val">00</span><span class="countdown-label">Secs</span></div>
+          </div>
+          
+          <div style="margin-top:25px;">
+            <a href="contact.html" class="btn btn-primary">Register for Hackathon</a>
+          </div>
+        </div>
+
+        <div class="animate-zoom-in text-center">
+          <img src="../assets/images/events/hackathon.svg" alt="Hackathon Event Showcase" style="border-radius:12px; width:100%; max-width:400px; margin:0 auto; box-shadow:var(--card-shadow)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events Calendar Grid -->
+  <section class="section" style="background-color: var(--bg-secondary)">
+    <div class="container">
+      <h2 class="section-title text-center" style="display:block;">Academic &amp; Cultural Calendar</h2>
+      <p class="section-subtitle text-center">A glimpse of the upcoming workshops, seminars, fests, and symposiums.</p>
+
+      <div class="events-grid">
+        <!-- Event 1 -->
+        <div class="event-card glass-card animate-slide-up">
+          <img src="../assets/images/campus/ai_lab.svg" alt="Event image" class="event-img">
+          <h3>Computer Vision Workshop</h3>
+          <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:20px; flex-grow:1;">A 3-day hand-on boot-camp covering YOLO detection frameworks, OpenCV segmentation, and cloud vision API deployments.</p>
+          <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:15px;">
+            📅 July 15, 2026 | 🏢 CSE Lab 4
+          </div>
+          <a href="contact.html" class="btn btn-secondary">Register Now</a>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="event-card glass-card animate-slide-up">
+          <img src="../assets/images/campus/students_hub.svg" alt="Event image" class="event-img">
+          <h3>AURA Technical Symposium</h3>
+          <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:20px; flex-grow:1;">Annual technical symposium with paper presentation contests, circuit design contests, and code debugging rounds.</p>
+          <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:15px;">
+            📅 Sept 20, 2026 | 🏢 Auditorium Block
+          </div>
+          <a href="contact.html" class="btn btn-secondary">Register Now</a>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="event-card glass-card animate-slide-up">
+          <img src="../assets/images/campus/aiml_campus.svg" alt="Event image" class="event-img" style="filter: hue-rotate(90deg)">
+          <h3>AIML Cultural Fest 2026</h3>
+          <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:20px; flex-grow:1;">Grand annual day showcasing dance competitions, theater scripts, musical acts, and visual design showcases.</p>
+          <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:15px;">
+            📅 Oct 12, 2026 | 🏢 Central Open Arena
+          </div>
+          <a href="contact.html" class="btn btn-secondary">Register Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Circulars, Announcements, Achievements -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid" style="grid-template-columns:1fr 1fr; gap:60px; align-items:flex-start;">
+        
+        <!-- Left: News & Circulars -->
+        <div class="animate-slide-up">
+          <h3 style="font-size:1.8rem; color:var(--accent-primary); margin-bottom:24px; border-bottom: 2px solid var(--card-border); padding-bottom:10px;">Latest Announcements</h3>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:20px;">
+            <li style="border-bottom:1px solid var(--card-border); padding-bottom:12px;">
+              <span style="font-size:0.75rem; font-weight:700; color:var(--accent-secondary); display:block; margin-bottom:4px;">EXAMS</span>
+              <a href="#" style="font-weight:600; font-size:1.05rem;">B.Tech 4-II Semester End Practical Exam Schedules Released</a>
+              <p style="font-size:0.85rem; color:var(--text-muted); margin-top:2px;">Issued on: July 04, 2026</p>
+            </li>
+            
+            <li style="border-bottom:1px solid var(--card-border); padding-bottom:12px;">
+              <span style="font-size:0.75rem; font-weight:700; color:var(--accent-secondary); display:block; margin-bottom:4px;">CIRCULARS</span>
+              <a href="#" style="font-weight:600; font-size:1.05rem;">Registration guidelines for placement training classes (Phase III)</a>
+              <p style="font-size:0.85rem; color:var(--text-muted); margin-top:2px;">Issued on: July 02, 2026</p>
+            </li>
+
+            <li style="padding-bottom:12px;">
+              <span style="font-size:0.75rem; font-weight:700; color:var(--accent-secondary); display:block; margin-bottom:4px;">RESULTS</span>
+              <a href="#" style="font-weight:600; font-size:1.05rem;">B.Tech 3-I Supplementary Exam Results (R20 Regulation) Declared</a>
+              <p style="font-size:0.85rem; color:var(--text-muted); margin-top:2px;">Issued on: June 28, 2026</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right: Achievements -->
+        <div class="animate-slide-up">
+          <h3 style="font-size:1.8rem; color:var(--accent-secondary); margin-bottom:24px; border-bottom: 2px solid var(--card-border); padding-bottom:10px;">Our Achievements</h3>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:20px;">
+            <li style="display:flex; gap:16px; align-items:flex-start;">
+              <span style="font-size:1.5rem; line-height:1;">🏆</span>
+              <div>
+                <h4 style="font-size:1.1rem; font-weight:600; margin-bottom:2px;">Smart India Hackathon Winners</h4>
+                <p style="font-size:0.85rem; color:var(--text-secondary)">AIML third-year student team won the 1st prize in Ministry of Education's national hackathon for developing AI crop health scanner models.</p>
+              </div>
+            </li>
+
+            <li style="display:flex; gap:16px; align-items:flex-start;">
+              <span style="font-size:1.5rem; line-height:1;">🏆</span>
+              <div>
+                <h4 style="font-size:1.1rem; font-weight:600; margin-bottom:2px;">Research Publications (IEEE)</h4>
+                <p style="font-size:0.85rem; color:var(--text-secondary)">Associate Professor Dr. M. Sreedhar published a breakthrough paper on autonomous drone route planning in IEEE Transactions on Intelligent Systems.</p>
+              </div>
+            </li>
+
+            <li style="display:flex; gap:16px; align-items:flex-start;">
+              <span style="font-size:1.5rem; line-height:1;">🏆</span>
+              <div>
+                <h4 style="font-size:1.1rem; font-weight:600; margin-bottom:2px;">University Gold Medalists</h4>
+                <p style="font-size:0.85rem; color:var(--text-secondary)">AIML students bagged 4 university rank medals in recent convocation ceremonies for scoring consecutive semesters SGPA of 10.0.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="../assets/icons/aiml_logo.svg" alt="AIML Logo">
+            <h2>AIML Deemed to be University</h2>
+          </div>
+          <p>Madanapalle Institute of Technology &amp; Science (AIML) is a premier higher education institution delivering research-driven technical programs.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About AIML</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="events.html">Events &amp; News</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Departments</h3>
+          <ul class="footer-links">
+            <li><a href="departments.html#aiml">AI &amp; ML</a></li>
+            <li><a href="departments.html#cse">Computer Science</a></li>
+            <li><a href="departments.html#ece">Electronics &amp; Comm</a></li>
+            <li><a href="departments.html#mech">Mechanical Eng</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Contact Info</h3>
+          <ul class="footer-links" style="color: var(--text-secondary); font-size:0.9rem">
+            <li>AIML Campus, Post Box No: 14, Kadiri Road, Angallu, Madanapalle - 517325, Andhra Pradesh, India</li>
+            <li>Phone: +91-8571-280255</li>
+            <li>Email: admissions@aiml.edu.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AIML Deemed to be University. All Rights Reserved. Designed by Python-FSD Team.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

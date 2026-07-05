@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty | AIML Deemed to be University</title>
+  <meta name="description" content="Meet our expert engineering and AIML faculty at AIML Deemed to be University. Search profiles by name and department.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation Bar -->
+  <header>
+    <div class="navbar-container">
+      <a href="../index.html" class="logo-wrapper">
+        <img src="../assets/icons/aiml_logo.svg" alt="AIML Logo" class="logo-icon">
+        <div class="logo-text">
+          <h1>AIML</h1>
+          <p>Deemed to be University</p>
+        </div>
+      </a>
+
+      <button class="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item-dropdown">
+            <a href="departments.html" class="nav-link">Departments</a>
+            <ul class="dropdown-menu">
+              <li class="dropdown-item"><a href="departments.html#aiml">AI &amp; ML</a></li>
+              <li class="dropdown-item"><a href="departments.html#cse">Computer Science</a></li>
+              <li class="dropdown-item"><a href="departments.html#ece">Electronics &amp; Comm</a></li>
+              <li class="dropdown-item"><a href="departments.html#mech">Mechanical Eng</a></li>
+            </ul>
+          </li>
+          <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+          <li><a href="placements.html" class="nav-link">Placements</a></li>
+          <li><a href="faculty.html" class="nav-link active">Faculty</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+              <svg class="moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+              </svg>
+              <svg class="sun-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="section" style="padding-top:140px; padding-bottom:50px; background: linear-gradient(135deg, var(--bg-secondary), var(--bg-primary)); text-align:center;">
+    <div class="container animate-fade-in">
+      <h1 style="font-size:3rem; margin-bottom:10px;">Our Distinguished Faculty</h1>
+      <p style="color:var(--text-secondary); max-width:600px; margin:0 auto;">Search or filter profiles of professors and research leaders at AIML.</p>
+    </div>
+  </section>
+
+  <!-- Faculty Listing with Search -->
+  <section class="section">
+    <div class="container">
+      
+      <!-- Search Panel -->
+      <div class="faculty-search-wrapper animate-slide-up">
+        <div class="search-input-group">
+          <input type="text" id="search-faculty" class="form-control" placeholder="Search by name, research area, or qualification...">
+        </div>
+        <div style="min-width:200px;">
+          <select id="filter-faculty-dept" class="form-control">
+            <option value="">All Departments</option>
+            <option value="aiml">AI &amp; ML</option>
+            <option value="cse">Computer Science</option>
+            <option value="ece">Electronics &amp; Comm</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Faculty Grid -->
+      <div class="faculty-grid">
+        <!-- Faculty 1 -->
+        <div class="faculty-card glass-card animate-slide-up" data-department="aiml">
+          <img src="../assets/images/faculty/hod_aiml.svg" alt="Dr. K. Saritha" class="faculty-photo">
+          <h3>Dr. K. Saritha</h3>
+          <div class="faculty-designation">Professor &amp; HOD</div>
+          <ul class="faculty-details-list">
+            <li>🎓 <strong>Qualification:</strong> Ph.D in Computer Science (Neural Networks)</li>
+            <li>💼 <strong>Experience:</strong> 18 Years</li>
+            <li>🏫 <strong>Department:</strong> AI &amp; Machine Learning</li>
+          </ul>
+        </div>
+
+        <!-- Faculty 2 -->
+        <div class="faculty-card glass-card animate-slide-up" data-department="aiml">
+          <img src="../assets/images/faculty/hod_aiml.svg" alt="Dr. M. Sreedhar" class="faculty-photo" style="filter: hue-rotate(60deg)">
+          <h3>Dr. M. Sreedhar</h3>
+          <div class="faculty-designation">Associate Professor</div>
+          <ul class="faculty-details-list">
+            <li>🎓 <strong>Qualification:</strong> Ph.D in AI &amp; Robotics</li>
+            <li>💼 <strong>Experience:</strong> 12 Years</li>
+            <li>🏫 <strong>Department:</strong> AI &amp; Machine Learning</li>
+          </ul>
+        </div>
+
+        <!-- Faculty 3 -->
+        <div class="faculty-card glass-card animate-slide-up" data-department="cse">
+          <img src="../assets/images/faculty/hod_aiml.svg" alt="Dr. R. Kalpana" class="faculty-photo" style="filter: hue-rotate(120deg)">
+          <h3>Dr. R. Kalpana</h3>
+          <div class="faculty-designation">Professor &amp; CSE HOD</div>
+          <ul class="faculty-details-list">
+            <li>🎓 <strong>Qualification:</strong> Ph.D in CSE (Database Systems)</li>
+            <li>💼 <strong>Experience:</strong> 20 Years</li>
+            <li>🏫 <strong>Department:</strong> Computer Science</li>
+          </ul>
+        </div>
+
+        <!-- Faculty 4 -->
+        <div class="faculty-card glass-card animate-slide-up" data-department="cse">
+          <img src="../assets/images/faculty/hod_aiml.svg" alt="Dr. G. Arun" class="faculty-photo" style="filter: hue-rotate(180deg)">
+          <h3>Dr. G. Arun</h3>
+          <div class="faculty-designation">Associate Professor</div>
+          <ul class="faculty-details-list">
+            <li>🎓 <strong>Qualification:</strong> Ph.D in Cloud Computing &amp; Cybersecurity</li>
+            <li>💼 <strong>Experience:</strong> 10 Years</li>
+            <li>🏫 <strong>Department:</strong> Computer Science</li>
+          </ul>
+        </div>
+
+        <!-- Faculty 5 -->
+        <div class="faculty-card glass-card animate-slide-up" data-department="ece">
+          <img src="../assets/images/faculty/hod_aiml.svg" alt="Dr. S. A. K. Jilani" class="faculty-photo" style="filter: hue-rotate(240deg)">
+          <h3>Dr. S. A. K. Jilani</h3>
+          <div class="faculty-designation">Professor &amp; Dean</div>
+          <ul class="faculty-details-list">
+            <li>🎓 <strong>Qualification:</strong> Ph.D in VLSI and Signals Processing</li>
+            <li>💼 <strong>Experience:</strong> 22 Years</li>
+            <li>🏫 <strong>Department:</strong> Electronics &amp; Comm</li>
+          </ul>
+        </div>
+
+        <!-- Faculty 6 -->
+        <div class="faculty-card glass-card animate-slide-up" data-department="aiml">
+          <img src="../assets/images/faculty/hod_aiml.svg" alt="Dr. V. Kavitha" class="faculty-photo" style="filter: hue-rotate(300deg)">
+          <h3>Dr. V. Kavitha</h3>
+          <div class="faculty-designation">Assistant Professor</div>
+          <ul class="faculty-details-list">
+            <li>🎓 <strong>Qualification:</strong> Ph.D in Natural Language Processing (NLP)</li>
+            <li>💼 <strong>Experience:</strong> 7 Years</li>
+            <li>🏫 <strong>Department:</strong> AI &amp; Machine Learning</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="../assets/icons/aiml_logo.svg" alt="AIML Logo">
+            <h2>AIML Deemed to be University</h2>
+          </div>
+          <p>Madanapalle Institute of Technology &amp; Science (AIML) is a premier higher education institution delivering research-driven technical programs.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About AIML</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="events.html">Events &amp; News</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Departments</h3>
+          <ul class="footer-links">
+            <li><a href="departments.html#aiml">AI &amp; ML</a></li>
+            <li><a href="departments.html#cse">Computer Science</a></li>
+            <li><a href="departments.html#ece">Electronics &amp; Comm</a></li>
+            <li><a href="departments.html#mech">Mechanical Eng</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Contact Info</h3>
+          <ul class="footer-links" style="color: var(--text-secondary); font-size:0.9rem">
+            <li>AIML Campus, Post Box No: 14, Kadiri Road, Angallu, Madanapalle - 517325, Andhra Pradesh, India</li>
+            <li>Phone: +91-8571-280255</li>
+            <li>Email: admissions@aiml.edu.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AIML Deemed to be University. All Rights Reserved. Designed by Python-FSD Team.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <filter id="logoShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <!-- Background Shield/Circle -->
+  <circle cx="50" cy="50" r="45" fill="none" stroke="url(#logoGrad)" stroke-width="3" filter="url(#logoShadow)" />
+  <circle cx="50" cy="50" r="38" fill="url(#logoGrad)" opacity="0.1" />
+  
+  <!-- AI/Gear core symbol -->
+  <path d="M50,22 L53,32 L63,30 L58,38 L67,42 L58,47 L63,56 L53,54 L50,64 L47,54 L37,56 L42,47 L33,42 L42,38 L37,30 L47,32 Z" fill="url(#logoGrad)" />
+  
+  <!-- Inner circular ring -->
+  <circle cx="50" cy="50" r="14" fill="#0b0f19" stroke="url(#logoGrad)" stroke-width="2" />
+  
+  <!-- "AI" in the center -->
+  <text x="50" y="54" font-family="'Outfit', sans-serif" font-size="11" font-weight="900" fill="#ffffff" text-anchor="middle">AI</text>
+  
+  <!-- Graduation Cap -->
+  <path d="M50,14 L65,20 L50,26 L35,20 Z" fill="#ffd700" />
+  <path d="M60,22.2 L60,30 C60,30 55,34 50,34 C45,34 40,30 40,30 L40,22.2" fill="none" stroke="#ffd700" stroke-width="1.5" />
+  <path d="M65,20 L65,28 L67,28 L67,20" fill="#ffd700" />
+</svg>

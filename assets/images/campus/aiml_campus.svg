@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#skyGrad)" />
+  <rect width="800" height="500" fill="url(#grid)" />
+  
+  <!-- Sun/Glow in background -->
+  <circle cx="400" cy="150" r="120" fill="#8b5cf6" opacity="0.15" filter="blur(40px)" />
+  <circle cx="650" cy="180" r="80" fill="#06b6d4" opacity="0.1" filter="blur(30px)" />
+  
+  <!-- Mountains/Hills outline -->
+  <path d="M-100,500 L150,300 L400,450 L650,280 L900,500 Z" fill="#111827" opacity="0.8" />
+  <path d="M0,500 L300,350 L550,480 L800,320 L1000,500 Z" fill="#0f172a" />
+  
+  <!-- Campus main tech building (Isometric style flat vector) -->
+  <!-- Left Wing -->
+  <polygon points="180,450 180,280 320,230 320,400" fill="url(#glassGrad)" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+  <!-- Left Wing Windows -->
+  <path d="M200,430 L200,295 M220,423 L220,288 M240,416 L240,281 M260,409 L260,274 M280,402 L280,267 M300,395 L300,260" stroke="#06b6d4" stroke-width="3" opacity="0.4" />
+  
+  <!-- Right Wing -->
+  <polygon points="320,400 320,230 460,280 460,450" fill="url(#glassGrad)" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+  <!-- Right Wing Windows -->
+  <path d="M340,393 L340,258 M360,400 L360,265 M380,407 L380,272 M400,414 L400,279 M420,421 L420,286 M440,428 L440,293" stroke="#8b5cf6" stroke-width="3" opacity="0.4" />
+  
+  <!-- Central Tower -->
+  <polygon points="290,420 290,180 350,180 350,420" fill="#1e293b" stroke="url(#glowGrad)" stroke-width="2" />
+  <polygon points="290,180 320,150 350,180" fill="#334155" />
+  
+  <!-- Glowing AI Logo on Central Tower -->
+  <circle cx="320" cy="230" r="15" fill="none" stroke="#06b6d4" stroke-width="2" />
+  <line x1="320" y1="210" x2="320" y2="250" stroke="#06b6d4" stroke-width="1.5" />
+  <line x1="300" y1="230" x2="340" y2="230" stroke="#06b6d4" stroke-width="1.5" />
+  <circle cx="320" cy="230" r="6" fill="#8b5cf6" />
+  
+  <!-- Secondary Block -->
+  <polygon points="500,460 500,330 620,290 620,420" fill="url(#glassGrad)" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+  
+  <!-- Pathways & Trees -->
+  <polygon points="100,500 320,410 400,430 450,430 650,500" fill="#1e293b" />
+  
+  <!-- Glowing lights (cyberpunk style MITS campus) -->
+  <circle cx="210" cy="460" r="4" fill="#06b6d4" />
+  <circle cx="280" cy="440" r="4" fill="#8b5cf6" />
+  <circle cx="360" cy="435" r="4" fill="#06b6d4" />
+  <circle cx="550" cy="460" r="4" fill="#8b5cf6" />
+  
+</svg>

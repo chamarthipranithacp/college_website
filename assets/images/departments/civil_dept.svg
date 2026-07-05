@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c2340" />
+      <stop offset="100%" stop-color="#1d3557" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" rx="12" />
+  
+  <!-- Architectural blueprint building outlines -->
+  <line x1="80" y1="210" x2="320" y2="210" stroke="#f1faee" stroke-width="2.5" />
+  <rect x="120" y="90" width="50" height="120" fill="none" stroke="#a8dadc" stroke-width="1.5" stroke-dasharray="3,3" />
+  <rect x="180" y="60" width="60" height="150" fill="none" stroke="#a8dadc" stroke-width="2" />
+  <rect x="250" y="110" width="40" height="100" fill="none" stroke="#a8dadc" stroke-width="1.5" stroke-dasharray="3,3" />
+  
+  <!-- Grid Lines to look like drafting paper -->
+  <line x1="180" y1="90" x2="240" y2="90" stroke="rgba(168,218,220,0.3)" />
+  <line x1="180" y1="120" x2="240" y2="120" stroke="rgba(168,218,220,0.3)" />
+  <line x1="180" y1="150" x2="240" y2="150" stroke="rgba(168,218,220,0.3)" />
+  
+  <text x="200" y="250" font-family="'Outfit', sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Civil Engineering</text>
+  <text x="200" y="270" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#a8dadc" text-anchor="middle">Structural Designs &amp; Blueprint Graphics</text>
+</svg>

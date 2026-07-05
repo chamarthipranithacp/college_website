@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIML Deemed to be University | AI &amp; ML Department</title>
+  <meta name="description" content="Explore the Department of Artificial Intelligence and Machine Learning at Madanapalle Institute of Technology &amp; Science (AIML Deemed to be University).">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+
+  <!-- 1. Loading Screen -->
+  <div id="loading-screen">
+    <div class="spinner">
+      <div class="spinner-circle"></div>
+      <div class="spinner-circle"></div>
+      <div class="spinner-circle"></div>
+    </div>
+    <div class="loading-text">AIML UNIVERSITY</div>
+  </div>
+
+  <!-- 2. Sticky Navigation Bar -->
+  <header>
+    <div class="navbar-container">
+      <a href="index.html" class="logo-wrapper">
+        <img src="assets/icons/aiml_logo.svg" alt="AIML Logo" class="logo-icon">
+        <div class="logo-text">
+          <h1>AIML</h1>
+          <p>Deemed to be University</p>
+        </div>
+      </a>
+
+      <button class="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="pages/about.html" class="nav-link">About</a></li>
+          <li class="nav-item-dropdown">
+            <a href="pages/departments.html" class="nav-link">Departments</a>
+            <ul class="dropdown-menu">
+              <li class="dropdown-item"><a href="pages/departments.html#aiml">AI &amp; ML</a></li>
+              <li class="dropdown-item"><a href="pages/departments.html#cse">Computer Science</a></li>
+              <li class="dropdown-item"><a href="pages/departments.html#ece">Electronics &amp; Comm</a></li>
+              <li class="dropdown-item"><a href="pages/departments.html#mech">Mechanical Eng</a></li>
+            </ul>
+          </li>
+          <li><a href="pages/admissions.html" class="nav-link">Admissions</a></li>
+          <li><a href="pages/placements.html" class="nav-link">Placements</a></li>
+          <li><a href="pages/faculty.html" class="nav-link">Faculty</a></li>
+          <li><a href="pages/events.html" class="nav-link">Events</a></li>
+          <li><a href="pages/gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+          <li>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+              <!-- Moon Icon -->
+              <svg class="moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+              </svg>
+              <!-- Sun Icon -->
+              <svg class="sun-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 3. Hero Banner Image Slider -->
+  <section class="hero-slider">
+    <!-- Slide 1 -->
+    <div class="slide active">
+      <img src="assets/images/campus/aiml_campus.svg" alt="AIML Campus" class="slide-image">
+      <div class="container">
+        <div class="slide-content">
+          <h2>Empowering Minds, Shaping Futures</h2>
+          <p>Welcome to Madanapalle Institute of Technology &amp; Science (AIML), where state-of-the-art infrastructure meets top-tier research opportunities in AIML.</p>
+          <div class="slide-buttons">
+            <a href="pages/admissions.html" class="btn btn-primary">Apply Now</a>
+            <a href="pages/about.html" class="btn btn-secondary">Explore Campus</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Slide 2 -->
+    <div class="slide">
+      <img src="assets/images/campus/ai_lab.svg" alt="AIML AI Research Lab" class="slide-image">
+      <div class="container">
+        <div class="slide-content">
+          <h2>Pioneering Artificial Intelligence &amp; ML</h2>
+          <p>Dive deep into deep learning, neural networks, and high-performance computing pipelines powered by cutting edge GPU clusters.</p>
+          <div class="slide-buttons">
+            <a href="pages/departments.html" class="btn btn-primary">Learn Program details</a>
+            <a href="pages/faculty.html" class="btn btn-secondary">Meet Our Experts</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+      <img src="assets/images/campus/students_hub.svg" alt="AIML Innovation Center" class="slide-image">
+      <div class="container">
+        <div class="slide-content">
+          <h2>Ignite Innovation &amp; Entrepreneurship</h2>
+          <p>Collaborate in our design cells, hack for solutions, and scale your academic models into viable industry projects.</p>
+          <div class="slide-buttons">
+            <a href="pages/events.html" class="btn btn-primary">View Upcoming Events</a>
+            <a href="pages/placements.html" class="btn btn-secondary">Check Placements</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="slider-arrow slider-arrow-left" aria-label="Previous Slide">&#10094;</button>
+    <button class="slider-arrow slider-arrow-right" aria-label="Next Slide">&#10095;</button>
+
+    <!-- Indicators -->
+    <div class="slider-indicators"></div>
+  </section>
+
+  <!-- 4. Admission Open Banner -->
+  <section class="admission-banner">
+    <div class="container">
+      <div class="banner-grid">
+        <div class="banner-text">
+          <h3>B.Tech AIML Admissions Open for Batch 2026-2030</h3>
+          <p>Avail academic scholarships and gain exposure in cognitive learning streams.</p>
+        </div>
+        <a href="pages/admissions.html" class="btn btn-primary">Apply Online Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome / Intro Section -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="animate-slide-up">
+          <h2 class="section-title text-center" style="display:block; text-align:left; margin-left:0;">Welcome to the Department of AIML</h2>
+          <p style="margin-top:20px; font-size:1.1rem; color:var(--text-secondary)">
+            The Department of Artificial Intelligence and Machine Learning at AIML Deemed to be University is dedicated to developing world-class engineers equipped to handle the computational revolutions of tomorrow. Through solid foundations in mathematical optimization, neural networks, computer vision, and robotics, we prepare students for dynamic roles in the technology sector.
+          </p>
+          <p style="margin-top:15px; color:var(--text-secondary)">
+            Our collaboration with premium technology giants allows students to undergo deep industrial internships, research programs, and global hackathons during their academic path.
+          </p>
+          <div style="margin-top: 30px;">
+            <a href="pages/about.html" class="btn btn-secondary">Learn More About AIML</a>
+          </div>
+        </div>
+        <div class="animate-zoom-in text-center">
+          <img src="assets/images/departments/aiml_dept.svg" alt="AIML Icon Grid" style="border-radius:16px; box-shadow:var(--card-shadow); max-width: 90%; margin: 0 auto;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Statistics Counter Section -->
+  <section class="section stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item glass-card animate-zoom-in">
+          <span class="stat-number" data-target="5000" data-suffix="+">0</span>
+          <span class="stat-label">Enrolled Students</span>
+        </div>
+        <div class="stat-item glass-card animate-zoom-in">
+          <span class="stat-number" data-target="350" data-suffix="+">0</span>
+          <span class="stat-label">Expert Faculty Members</span>
+        </div>
+        <div class="stat-item glass-card animate-zoom-in">
+          <span class="stat-number" data-target="98" data-suffix="%">0</span>
+          <span class="stat-label">Placement Percentage</span>
+        </div>
+        <div class="stat-item glass-card animate-zoom-in">
+          <span class="stat-number" data-target="150" data-suffix="+">0</span>
+          <span class="stat-label">Top Recruiters</span>
+        </div>
+        <div class="stat-item glass-card animate-zoom-in">
+          <span class="stat-number" data-target="50" data-suffix="+">0</span>
+          <span class="stat-label">Advanced Research Labs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Testimonial Section -->
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="section-title">What Our Alumni Say</h2>
+      <p class="section-subtitle">Hear about academic experiences and career leaps from the AIML pioneers.</p>
+      
+      <div class="about-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:30px; margin-top:40px;">
+        <div class="glass-card text-center animate-slide-up">
+          <img src="assets/images/faculty/hod_aiml.svg" alt="Alumni Avatar 1" class="leader-avatar" style="border-color: var(--accent-secondary)">
+          <p style="font-style: italic; color:var(--text-secondary)">"The intensive GPU compute nodes available at the AIML labs enabled me to train complex convolutional networks for my final project. The guidance of teachers was stellar!"</p>
+          <h4 style="margin-top: 15px; font-size:1.15rem">Karthik Reddy</h4>
+          <p style="font-size:0.8rem; color:var(--text-muted)">B.Tech AIML (Batch of 2025) • Machine Learning Engineer at Amazon</p>
+        </div>
+        <div class="glass-card text-center animate-slide-up">
+          <img src="assets/images/faculty/hod_aiml.svg" alt="Alumni Avatar 2" class="leader-avatar" style="border-color: var(--accent-secondary)">
+          <p style="font-style: italic; color:var(--text-secondary)">"From hackathons to high-performance labs, AIML provided me with continuous platforms to prove my algorithmic models. Today I apply those exact concepts at Microsoft."</p>
+          <h4 style="margin-top: 15px; font-size:1.15rem">Sravani Priya</h4>
+          <p style="font-size:0.8rem; color:var(--text-muted)">B.Tech AIDS (Batch of 2025) • AI Scientist at Microsoft</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Accordion) -->
+  <section class="section" style="background-color: var(--bg-secondary)">
+    <div class="container">
+      <h2 class="section-title text-center" style="display:block;">Frequently Asked Questions</h2>
+      <p class="section-subtitle text-center">Common inquiries from prospective students and parents about AIML programs.</p>
+
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>How to apply for AIML department courses at AIML?</h3>
+            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+          </div>
+          <div class="faq-body">
+            <p>Students can apply online through our official Admissions Portal. Candidates need to provide details of their qualifying entrance exam (e.g. AP-EAPCET, JEE Mains) along with senior secondary marksheets.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Is hostel accommodation available for students?</h3>
+            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+          </div>
+          <div class="faq-body">
+            <p>Yes, separate and fully secured residential buildings for both boys and girls are situated inside the campus. The hostel offers Wi-Fi connectivity, modern mess halls, laundry services, and gym rooms.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>What is the scholarship eligibility criteria?</h3>
+            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+          </div>
+          <div class="faq-body">
+            <p>AIML Deemed to be University offers merit scholarships to top performers in national boards, JEE Mains rank holders, and state entrance toppers. Fee waivers are also provided for sports achievers and underprivileged circles.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>What are the placement opportunities after studying AIML?</h3>
+            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+          </div>
+          <div class="faq-body">
+            <p>Graduates are recruited by top tech firms (TCS, Accenture, Microsoft, Amazon) in profiles such as Data Scientist, ML Engineer, Data Analyst, Software Engineer, and AI Researcher. Over 98% of students secure placements annually.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" aria-label="Back to Top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="assets/icons/aiml_logo.svg" alt="AIML Logo">
+            <h2>AIML Deemed to be University</h2>
+          </div>
+          <p>Madanapalle Institute of Technology &amp; Science (AIML) is a premier higher education institution delivering research-driven technical programs.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/about.html">About AIML</a></li>
+            <li><a href="pages/admissions.html">Admissions</a></li>
+            <li><a href="pages/placements.html">Placements</a></li>
+            <li><a href="pages/events.html">Events &amp; News</a></li>
+            <li><a href="pages/contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Departments</h3>
+          <ul class="footer-links">
+            <li><a href="pages/departments.html#aiml">AI &amp; ML</a></li>
+            <li><a href="pages/departments.html#cse">Computer Science</a></li>
+            <li><a href="pages/departments.html#ece">Electronics &amp; Comm</a></li>
+            <li><a href="pages/departments.html#eee">Electrical &amp; Electronics</a></li>
+            <li><a href="pages/departments.html#mech">Mechanical Eng</a></li>
+            <li><a href="pages/departments.html#civil">Civil Engineering</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Contact Info</h3>
+          <ul class="footer-links" style="color: var(--text-secondary); font-size:0.9rem">
+            <li>AIML Campus, Post Box No: 14, Kadiri Road, Angallu, Madanapalle - 517325, Andhra Pradesh, India</li>
+            <li>Phone: +91-8571-280255</li>
+            <li>Email: admissions@aiml.edu.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AIML Deemed to be University. All Rights Reserved. Designed by Python-FSD Team.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

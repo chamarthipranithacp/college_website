@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0c20" />
+      <stop offset="100%" stop-color="#15102a" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7209b7" />
+      <stop offset="100%" stop-color="#f72585" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" rx="12" />
+  
+  <!-- Server Towers with Lock -->
+  <rect x="130" y="70" width="140" height="40" rx="4" fill="none" stroke="url(#glow)" stroke-width="2" />
+  <rect x="130" y="120" width="140" height="40" rx="4" fill="none" stroke="url(#glow)" stroke-width="2" />
+  
+  <!-- Server LEDs -->
+  <circle cx="150" cy="90" r="3" fill="#f72585" />
+  <circle cx="150" cy="140" r="3" fill="#7209b7" />
+  <line x1="170" y1="90" x2="250" y2="90" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
+  <line x1="170" y1="140" x2="250" y2="140" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
+  
+  <!-- Lock overlay -->
+  <rect x="185" y="175" width="30" height="22" rx="4" fill="#f72585" />
+  <path d="M191,175 L191,168 C191,160 209,160 209,168 L209,175" fill="none" stroke="#f72585" stroke-width="2.5" />
+  
+  <text x="200" y="250" font-family="'Outfit', sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Information Technology</text>
+  <text x="200" y="270" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#f72585" text-anchor="middle">Network Security &amp; Databases</text>
+</svg>

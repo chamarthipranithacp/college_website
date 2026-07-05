@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Departments | AIML Deemed to be University</title>
+  <meta name="description" content="Explore various engineering, business, and computer applications departments at AIML Deemed to be University, specializing in AIML.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation Bar -->
+  <header>
+    <div class="navbar-container">
+      <a href="../index.html" class="logo-wrapper">
+        <img src="../assets/icons/aiml_logo.svg" alt="AIML Logo" class="logo-icon">
+        <div class="logo-text">
+          <h1>AIML</h1>
+          <p>Deemed to be University</p>
+        </div>
+      </a>
+
+      <button class="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item-dropdown">
+            <a href="departments.html" class="nav-link active">Departments</a>
+            <ul class="dropdown-menu">
+              <li class="dropdown-item"><a href="departments.html#aiml">AI &amp; ML</a></li>
+              <li class="dropdown-item"><a href="departments.html#cse">Computer Science</a></li>
+              <li class="dropdown-item"><a href="departments.html#ece">Electronics &amp; Comm</a></li>
+              <li class="dropdown-item"><a href="departments.html#mech">Mechanical Eng</a></li>
+            </ul>
+          </li>
+          <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+          <li><a href="placements.html" class="nav-link">Placements</a></li>
+          <li><a href="faculty.html" class="nav-link">Faculty</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+              <svg class="moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+              </svg>
+              <svg class="sun-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="section" style="padding-top:140px; padding-bottom:50px; background: linear-gradient(135deg, var(--bg-secondary), var(--bg-primary)); text-align:center;">
+    <div class="container animate-fade-in">
+      <h1 style="font-size:3rem; margin-bottom:10px;">Academic Departments</h1>
+      <p style="color:var(--text-secondary); max-width:600px; margin:0 auto;">Explore the diverse branches of engineering, computer applications, and management at AIML.</p>
+    </div>
+  </section>
+
+  <!-- Departments List -->
+  <section class="section">
+    <div class="container">
+      
+      <!-- Last Viewed Department Local Storage Alert -->
+      <div id="last-viewed-alert"></div>
+
+      <div class="departments-grid">
+        <!-- 1. AIML -->
+        <div id="aiml" class="dept-card glass-card animate-slide-up" style="border: 2px solid var(--accent-primary)">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/aiml_dept.svg" alt="AIML Department">
+          </div>
+          <h3>Artificial Intelligence &amp; Machine Learning</h3>
+          <p>Highlighting neural networks, cognitive algorithms, automated systems, and big data optimization models to lead the software industry.</p>
+          <div class="dept-hod">HOD: Dr. K. Saritha</div>
+          <button class="btn btn-primary btn-learn-more" data-dept="Artificial Intelligence &amp; Machine Learning">Learn More</button>
+        </div>
+
+        <!-- 2. CSE -->
+        <div id="cse" class="dept-card glass-card animate-slide-up">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/cse_dept.svg" alt="CSE Department">
+          </div>
+          <h3>Computer Science &amp; Engineering</h3>
+          <p>Foundational computer science architectures, operating systems, cloud engineering, data structures, and database principles.</p>
+          <div class="dept-hod">HOD: Dr. R. Kalpana</div>
+          <button class="btn btn-secondary btn-learn-more" data-dept="Computer Science &amp; Engineering">Learn More</button>
+        </div>
+
+        <!-- 3. IT -->
+        <div id="it" class="dept-card glass-card animate-slide-up">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/it_dept.svg" alt="IT Department">
+          </div>
+          <h3>Information Technology</h3>
+          <p>Network infrastructures, digital systems management, system administration, and cyber security implementation pathways.</p>
+          <div class="dept-hod">HOD: Dr. J. Subhashini</div>
+          <button class="btn btn-secondary btn-learn-more" data-dept="Information Technology">Learn More</button>
+        </div>
+
+        <!-- 4. ECE -->
+        <div id="ece" class="dept-card glass-card animate-slide-up">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/ece_dept.svg" alt="ECE Department">
+          </div>
+          <h3>Electronics &amp; Communication</h3>
+          <p>VLSIs, digital signal processing, wireless networks, satellite communications, and semiconductor microprocessor models.</p>
+          <div class="dept-hod">HOD: Dr. S. A. K. Jilani</div>
+          <button class="btn btn-secondary btn-learn-more" data-dept="Electronics &amp; Communication">Learn More</button>
+        </div>
+
+        <!-- 5. EEE -->
+        <div id="eee" class="dept-card glass-card animate-slide-up">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/eee_dept.svg" alt="EEE Department">
+          </div>
+          <h3>Electrical &amp; Electronics</h3>
+          <p>Power electronics grids, smart grid technologies, electrical machinery control, and green renewable power systems.</p>
+          <div class="dept-hod">HOD: Dr. A. V. R. S. Murthy</div>
+          <button class="btn btn-secondary btn-learn-more" data-dept="Electrical &amp; Electronics">Learn More</button>
+        </div>
+
+        <!-- 6. ME -->
+        <div id="mech" class="dept-card glass-card animate-slide-up">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/mech_dept.svg" alt="Mechanical Department">
+          </div>
+          <h3>Mechanical Engineering</h3>
+          <p>Thermodynamics layouts, fluid flow engineering, CAD/CAM models, robotic kinematics, and metallurgy materials research.</p>
+          <div class="dept-hod">HOD: Dr. Prasanna Kumar</div>
+          <button class="btn btn-secondary btn-learn-more" data-dept="Mechanical Engineering">Learn More</button>
+        </div>
+
+        <!-- 7. Civil -->
+        <div id="civil" class="dept-card glass-card animate-slide-up">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/civil_dept.svg" alt="Civil Department">
+          </div>
+          <h3>Civil Engineering</h3>
+          <p>Structural designs, geotech engineering, highway layouts, hydrology systems, and green building surveying strategies.</p>
+          <div class="dept-hod">HOD: Dr. Dipankar Roy</div>
+          <button class="btn btn-secondary btn-learn-more" data-dept="Civil Engineering">Learn More</button>
+        </div>
+
+        <!-- 8. MBA -->
+        <div id="mba" class="dept-card glass-card animate-slide-up">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/mba_dept.svg" alt="MBA Department">
+          </div>
+          <h3>Master of Business Administration</h3>
+          <p>Financial management grids, executive human resource plans, supply chains, and start-up scaling strategies.</p>
+          <div class="dept-hod">HOD: Dr. D. Pradeep Kumar</div>
+          <button class="btn btn-secondary btn-learn-more" data-dept="Master of Business Administration">Learn More</button>
+        </div>
+
+        <!-- 9. MCA -->
+        <div id="mca" class="dept-card glass-card animate-slide-up">
+          <div class="dept-img-container">
+            <img src="../assets/images/departments/mca_dept.svg" alt="MCA Department">
+          </div>
+          <h3>Master of Computer Applications</h3>
+          <p>Advanced full-stack logic, software design schemas, mobile computing, and enterprise database integrations.</p>
+          <div class="dept-hod">HOD: Dr. S. G. Shrinivas</div>
+          <button class="btn btn-secondary btn-learn-more" data-dept="Master of Computer Applications">Learn More</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="../assets/icons/aiml_logo.svg" alt="AIML Logo">
+            <h2>AIML Deemed to be University</h2>
+          </div>
+          <p>Madanapalle Institute of Technology &amp; Science (AIML) is a premier higher education institution delivering research-driven technical programs.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About AIML</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="events.html">Events &amp; News</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Departments</h3>
+          <ul class="footer-links">
+            <li><a href="departments.html#aiml">AI &amp; ML</a></li>
+            <li><a href="departments.html#cse">Computer Science</a></li>
+            <li><a href="departments.html#ece">Electronics &amp; Comm</a></li>
+            <li><a href="departments.html#mech">Mechanical Eng</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Contact Info</h3>
+          <ul class="footer-links" style="color: var(--text-secondary); font-size:0.9rem">
+            <li>AIML Campus, Post Box No: 14, Kadiri Road, Angallu, Madanapalle - 517325, Andhra Pradesh, India</li>
+            <li>Phone: +91-8571-280255</li>
+            <li>Email: admissions@aiml.edu.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AIML Deemed to be University. All Rights Reserved. Designed by Python-FSD Team.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140152" />
+      <stop offset="100%" stop-color="#22007c" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff007f" />
+      <stop offset="100%" stop-color="#7928ca" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" rx="12" />
+  
+  <!-- Mobile screen and Database cylinder mockup -->
+  <!-- Mobile Screen -->
+  <rect x="120" y="80" width="65" height="120" rx="8" fill="none" stroke="url(#glow)" stroke-width="2" />
+  <circle cx="152" cy="188" r="4" fill="#ff007f" />
+  <line x1="140" y1="90" x2="165" y2="90" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" />
+  
+  <!-- Database Stack -->
+  <ellipse cx="230" cy="100" rx="30" ry="10" fill="none" stroke="url(#glow)" stroke-width="2" />
+  <path d="M200,100 V125 C200,135 260,135 260,125 V100" fill="none" stroke="url(#glow)" stroke-width="2" />
+  <path d="M200,125 V150 C200,160 260,160 260,150 V125" fill="none" stroke="url(#glow)" stroke-width="2" />
+  <path d="M200,150 V175 C200,185 260,185 260,175 V150" fill="none" stroke="url(#glow)" stroke-width="2" stroke-dns="1" />
+  
+  <!-- Connection Link -->
+  <path d="M185,140 H200" stroke="#7928ca" stroke-width="2" stroke-dasharray="3,3" />
+  
+  <text x="200" y="250" font-family="'Outfit', sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Master of Computer Applications</text>
+  <text x="200" y="270" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#ff007f" text-anchor="middle">Full Stack Logic, Apps &amp; Enterprise Systems</text>
+</svg>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | AIML Deemed to be University</title>
+  <meta name="description" content="Take a visual tour of AIML campus, research labs, sports arena, libraries, and hostels.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation Bar -->
+  <header>
+    <div class="navbar-container">
+      <a href="../index.html" class="logo-wrapper">
+        <img src="../assets/icons/aiml_logo.svg" alt="AIML Logo" class="logo-icon">
+        <div class="logo-text">
+          <h1>AIML</h1>
+          <p>Deemed to be University</p>
+        </div>
+      </a>
+
+      <button class="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item-dropdown">
+            <a href="departments.html" class="nav-link">Departments</a>
+            <ul class="dropdown-menu">
+              <li class="dropdown-item"><a href="departments.html#aiml">AI &amp; ML</a></li>
+              <li class="dropdown-item"><a href="departments.html#cse">Computer Science</a></li>
+              <li class="dropdown-item"><a href="departments.html#ece">Electronics &amp; Comm</a></li>
+              <li class="dropdown-item"><a href="departments.html#mech">Mechanical Eng</a></li>
+            </ul>
+          </li>
+          <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+          <li><a href="placements.html" class="nav-link">Placements</a></li>
+          <li><a href="faculty.html" class="nav-link">Faculty</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+              <svg class="moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+              </svg>
+              <svg class="sun-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="section" style="padding-top:140px; padding-bottom:50px; background: linear-gradient(135deg, var(--bg-secondary), var(--bg-primary)); text-align:center;">
+    <div class="container animate-fade-in">
+      <h1 style="font-size:3rem; margin-bottom:10px;">Campus Gallery</h1>
+      <p style="color:var(--text-secondary); max-width:600px; margin:0 auto;">Take a look inside the modern design spaces, lecture halls, and computational centers of AIML.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section">
+    <div class="container">
+      <div class="gallery-grid">
+        
+        <!-- Item 1: Campus Main -->
+        <div class="gallery-item animate-zoom-in">
+          <img src="../assets/images/campus/aiml_campus.svg" alt="AIML Main Campus Block">
+          <div class="gallery-item-overlay">
+            <span class="gallery-title">Main University Campus Block</span>
+          </div>
+        </div>
+
+        <!-- Item 2: AI Lab -->
+        <div class="gallery-item animate-zoom-in">
+          <img src="../assets/images/campus/ai_lab.svg" alt="AIML Advanced Research Center">
+          <div class="gallery-item-overlay">
+            <span class="gallery-title">AI &amp; Supercomputing Laboratory</span>
+          </div>
+        </div>
+
+        <!-- Item 3: Innovation Hub -->
+        <div class="gallery-item animate-zoom-in">
+          <img src="../assets/images/campus/students_hub.svg" alt="Incubation and Innovation Cell">
+          <div class="gallery-item-overlay">
+            <span class="gallery-title">Student Incubation &amp; Startup Cell</span>
+          </div>
+        </div>
+
+        <!-- Item 4: Hackathon Arena -->
+        <div class="gallery-item animate-zoom-in">
+          <img src="../assets/images/events/hackathon.svg" alt="Central Hackathon Seminar Hall">
+          <div class="gallery-item-overlay">
+            <span class="gallery-title">AIML Seminar Hall &amp; Auditorium</span>
+          </div>
+        </div>
+
+        <!-- Item 5: Department Hub (Reusing vector illustration) -->
+        <div class="gallery-item animate-zoom-in">
+          <img src="../assets/images/departments/aiml_dept.svg" alt="AIML Department Laboratories">
+          <div class="gallery-item-overlay">
+            <span class="gallery-title">Department Lab &amp; Compute Center</span>
+          </div>
+        </div>
+
+        <!-- Item 6: Campus Night View (reusing with hue modifications for visual difference) -->
+        <div class="gallery-item animate-zoom-in">
+          <img src="../assets/images/campus/aiml_campus.svg" alt="AIML Campus Landscape" style="filter: hue-rotate(150deg);">
+          <div class="gallery-item-overlay">
+            <span class="gallery-title">Campus Sports Complex &amp; Hostel Blocks</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Overlay -->
+  <div id="gallery-lightbox" class="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+      <button class="lightbox-arrow lightbox-arrow-left" aria-label="Previous Image">&#10094;</button>
+      <img src="" alt="Active Gallery Image" class="lightbox-img">
+      <button class="lightbox-arrow lightbox-arrow-right" aria-label="Next Image">&#10095;</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="../assets/icons/aiml_logo.svg" alt="AIML Logo">
+            <h2>AIML Deemed to be University</h2>
+          </div>
+          <p>Madanapalle Institute of Technology &amp; Science (AIML) is a premier higher education institution delivering research-driven technical programs.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About AIML</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="events.html">Events &amp; News</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Departments</h3>
+          <ul class="footer-links">
+            <li><a href="departments.html#aiml">AI &amp; ML</a></li>
+            <li><a href="departments.html#cse">Computer Science</a></li>
+            <li><a href="departments.html#ece">Electronics &amp; Comm</a></li>
+            <li><a href="departments.html#mech">Mechanical Eng</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Contact Info</h3>
+          <ul class="footer-links" style="color: var(--text-secondary); font-size:0.9rem">
+            <li>AIML Campus, Post Box No: 14, Kadiri Road, Angallu, Madanapalle - 517325, Andhra Pradesh, India</li>
+            <li>Phone: +91-8571-280255</li>
+            <li>Email: admissions@aiml.edu.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AIML Deemed to be University. All Rights Reserved. Designed by Python-FSD Team.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
